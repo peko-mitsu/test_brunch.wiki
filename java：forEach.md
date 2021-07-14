@@ -29,4 +29,11 @@ list.forEach(System.out::println);
 
 # forEachの注意点
 ・forRachメソッド内でcontinue、breakは記載でない。(コンパイルエラー起きるで)  
-　returnがcontinue相当になる。
+　returnがcontinue相当になる。  
+
+# 参考サイト
+JavaのforEachメソッドについて紹介｜forEachメソッドの使用方法を理解しよう  
+https://www.fenet.jp/java/column/java_beginner/5969/  
+
+【Java入門】拡張for文とJava8のforEachの使い方総まとめ  
+https://www.sejuku.net/blog/22232
